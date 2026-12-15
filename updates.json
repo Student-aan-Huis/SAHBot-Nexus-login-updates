@@ -3,9 +3,9 @@
     "portal-cookie-sync@sahbot": {
       "updates": [
         {
-          "version": "1.6.2",
-          "update_link": "https://addon.sahbot.koend.nl/sahbot-firefox-1.6.2.xpi",
-          "update_hash": "sha256:69a414ea36f07a05fe0507457e0ed0d21a6a91fa78a5f334ec5dd45b0786dd88"
+          "version": "1.6.3",
+          "update_link": "https://addon.sahbot.koend.nl/sahbot-firefox-1.6.3.xpi",
+          "update_hash": "sha256:e41c92c43409ed09e9073848618e9409257e42978786c76156804b09ba6288da"
         }
       ]
     }
